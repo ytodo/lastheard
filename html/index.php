@@ -21,7 +21,7 @@
  *
  */
 
-    $version = "v.2.2.4";
+    $version = "v.2.2.5";
 
     // functionの定義
     require_once '/opt/lastheard/scripts/functions.php';
@@ -137,7 +137,7 @@
 				$parts = explode("</td><td>", $line);		// tableの一行を各データに分割
 
 				$callsign =  substr($parts[0], 8, 8);		// 最初のpartsの<tr><td>:8文字の後ろ8文字がコールサイン
-				$port =  substr($parts[3], 8, -9);			// partsの4つ目がポート <center>xxxx</center>
+				$port =  substr($parts[4], 8, -9);			// partsの4つ目がポート <center>xxxx</center>
 				$port_preg = "/" . $port . "/";				// preg_matchに使用するため正規表現として'/'で囲う
 
 				// port番号でmulti_forward.logからそのポートが使用された時刻を取得
